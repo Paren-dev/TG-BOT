@@ -16,5 +16,12 @@ namespace TG_BOT
         {
             InitializeComponent();
         }
+        public void button1_Click(object sender, EventArgs e)
+        {
+            string token = textBox1.Text;
+            string chatId = textBox2.Text;
+            string message = textBox3.Text;
+      
+        }
     }
 }
